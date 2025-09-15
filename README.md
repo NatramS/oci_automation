@@ -6,7 +6,7 @@
 
 ---
 
-<h2>📌 Overview</h2>
+<h2> Overview</h2>
 
 Managing resources across multiple Oracle Cloud Infrastructure (OCI) tenancies can quickly become **time-consuming** and **error-prone**.  
 This repository provides a **Python automation script** that leverages the official **OCI Python SDK** to perform **safe and ordered cleanup of resources** in one or more OCI tenancies.
@@ -18,14 +18,14 @@ It is designed for:
 
 ---
 
-<h2>⚡ Features</h2>
+<h2>Features</h2>
 
 <ul>
-  <li>✅ Delete resources in the correct <b>dependency order</b> (instances → block storage → load balancers → DBs → networking)</li>
-  <li>✅ Works across <b>20+ OCI tenancies</b> using multiple profiles in <code>~/.oci/config</code></li>
-  <li>✅ Uses <b>OCI Python SDK</b> with built-in waiters for safe deletion</li>
-  <li>✅ Supports <b>compartment-level cleanup</b> (target specific compartments instead of wiping entire tenancy)</li>
-  <li>✅ Modular design → extend to add dry-run mode, exclusions, or tagging filters</li>
+  <li>Delete resources in the correct <b>dependency order</b> (instances → block storage → load balancers → DBs → networking)</li>
+  <li>Works across <b>20+ OCI tenancies</b> using multiple profiles in <code>~/.oci/config</code></li>
+  <li>Uses <b>OCI Python SDK</b> with built-in waiters for safe deletion</li>
+  <li>Supports <b>compartment-level cleanup</b> (target specific compartments instead of wiping entire tenancy)</li>
+  <li>Modular design → extend to add dry-run mode, exclusions, or tagging filters</li>
 </ul>
 
 ---
@@ -49,7 +49,7 @@ It is designed for:
 
 ---
 
-<h2>🚀 Getting Started</h2>
+<h2>Getting Started</h2>
 
 <h3>1. Clone the repository</h3>
 
